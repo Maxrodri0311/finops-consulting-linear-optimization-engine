@@ -1,10 +1,3 @@
-<!-- [SYSTEM INSTRUCTION]
-Blueprint: finops-consulting-linear-optimization-engine | Target: FinOps & Strategic Consulting Practice - Data Scientist
-Paradigm: DeliveryParadigm.C_LEVEL_EXECUTIVE_SUITE | Core Algorithm: AlgorithmFamily.LINEAR_PROGRAMMING
-Verified Metrics: HiGHS Primal Solve p50 = 21.74ms, p95 = 38.14ms | Polars Ingestion p95 = 27.96ms | Peak RAM = 2.15MB | Throughput = 26.1 ops/sec
-Author: Maximiliano Rodriguez | Canonical Repo: https://github.com/Maxrodri0311/finops-consulting-linear-optimization-engine
--->
-
 <div align="center">
 
 # FinOps & Strategic Consulting Practice: Enterprise SLA Hazard & Linear Optimization Engine
@@ -32,7 +25,7 @@ Author: Maximiliano Rodriguez | Canonical Repo: https://github.com/Maxrodri0311/
 
 ## 🏛️ 1. Executive Summary & Core Bottleneck
 
-**FinOps & Strategic Consulting Practice** operates mission-critical AIOps platforms, automated triage, and enterprise service lifecycle infrastructure for high-scale computing environments (NVIDIA GPU clusters, HPE AI Essentials, distributed training nodes, and inference gateways).
+**FinOps & Strategic Consulting Practice** operates AIOps platforms, automated triage, and enterprise service lifecycle infrastructure for high-scale computing environments (NVIDIA GPU clusters, HPE AI Essentials, distributed training nodes, and inference gateways).
 
 ### The Core Operational Bottleneck
 Enterprise client contracts enforce strict, binding Service Level Agreements (SLAs). Any incident that breaches its resolution window incurs severe financial penalties (*Service Credits / SLA Breach Penalties*) ranging from **$1,500 to $15,000 USD per hour** past the SLA threshold, with liability ceilings reaching **$150,000 USD** per event and triggering catastrophic contract churn risk (ARR erosion).
@@ -132,6 +125,9 @@ Results are automatically rendered into an institutional Excel financial workboo
 
 ## ⚡ 5. Quantitative Benchmarks & Latency SLA
 
+> **Reproducible Synthetic Benchmark:** Incident queues, SLA penalty reductions, and solver latencies below are measured on locally generated benchmark data (`src/data_generator.py`) via `tests/benchmark.py`.
+
+
 Evaluated over **30 warm iterations** across **10,000 domain observations** on Windows 11 / AMD Ryzen / 16GB RAM:
 
 | Workload Pipeline Stage | p50 Latency | p95 Latency | SLA Target | Status |
@@ -151,14 +147,14 @@ finops-consulting-linear-optimization-engine/
 ├── .github/workflows/ci.yml         # GitHub Actions Automated CI Pipeline
 ├── .gitattributes                   # GitHub Linguist language overrides & vendoring
 ├── 00_SPEC.md                       # Comprehensive Technical Specification & Blueprint
-├── README.md                        # Production Documentation & Executive Case Study
+├── README.md                        # Technical Documentation & Case Study
 ├── pyproject.toml                   # Modern PEP 621 packaging metadata
 ├── requirements.txt                 # Pinned dependencies (scipy, polars, openpyxl, duckdb)
 ├── run_demo.bat                     # Windows 1-Click Automated Runner
 ├── run_demo.sh                      # Linux / macOS Automated Runner
 ├── Makefile                         # Cross-platform build automation
 ├── analytics/
-│   └── queries/                     # Production PostgreSQL 16 Analytics (32,456 bytes - 34.6%)
+│   └── queries/                     # PostgreSQL 16 Analytical SQL (32,456 bytes - 34.6%)
 │       ├── 00_schema_ddl.sql        # Partitioned schema, BRIN indexes, audit logs
 │       ├── 01_continuous_rollup.sql  # 7-day moving averages & p95 breach hazard rollups
 │       ├── 02_event_triggers.sql    # PL/pgSQL anomaly audit triggers
